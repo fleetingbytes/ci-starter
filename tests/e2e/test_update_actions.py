@@ -55,8 +55,8 @@ def test_update_action(cli_runner: CliRunner, test_project_path_str, step_parser
     expected_actions["astral-sh/setup-uv"] = Action(
         owner="astral-sh",
         repo="setup-uv",
-        commit="1db35dd8eee11c5894872e0b383ae6c406cf738d",
-        version=Version.parse("10.4.0"),
+        commit="36300bab3f61b84e19f32b6bd26b7897f3c7e951",
+        version=Version.parse("10.4.2"),
     )
     expected_actions["pypa/gh-action-pypi-publish"] = Action(
         owner="pypa",
